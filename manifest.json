@@ -1,0 +1,15 @@
+{
+  "version": "1.2.0",
+  "channel": "stable",
+  "min_launcher": "1.0.0",
+  "notes": "Invite a otra persona con un enlace: puede ser un auto que va detrás o un peatón. Bocina y guiño de luces. Botones en el celular para acelerar, frenar y la reversa. Lista de controles.",
+  "released": "2026-12-01T04:02:27Z",
+  "files": {
+    "payload": {
+      "name": "volante-payload-1.2.0.zip",
+      "size": 13669913,
+      "sha256": "e380ca47a7fbfb4617ba00868b7c99eb5f8c2868ed00d95281176dae6bfd895e"
+    }
+  },
+  "launcher_url": "https://raw.githubusercontent.com/Sebastian0138/volanteApp/updates/VolanteJapon.exe"
+}
