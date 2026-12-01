@@ -1,0 +1,30 @@
+[
+ {
+  "id": "training",
+  "name": "Circuito de práctica",
+  "description": "Circuito cerrado propio con las pruebas del examen japonés (curva en S, crank, arranque en pendiente, semáforo, 止まれ) y carriles de frenado sobre nieve y hielo. Dimensiones de las pruebas según el reglamento japonés.",
+  "kind": "training",
+  "lengthKm": 4.2
+ },
+ {
+  "id": "sapporo",
+  "name": "Sapporo: centro",
+  "description": "Cuadrícula real con semáforos del centro de Sapporo (Odori, Ekimae-dori, Soseigawa): calles de sentido único, avenidas de varios carriles y nieve pulida en los cruces.",
+  "kind": "real",
+  "lengthKm": 42.2
+ },
+ {
+  "id": "rural",
+  "name": "Kutchan y Niseko",
+  "description": "Pueblo real de Kutchan y caminos rurales hacia Hirafu: cruces con 止まれ, calles sin línea central (30 km/h) y carreteras abiertas con nieve.",
+  "kind": "real",
+  "lengthKm": 80.2
+ },
+ {
+  "id": "pass",
+  "name": "Nakayama-toge (Ruta 230)",
+  "description": "Puerto de montaña real de Hokkaido entre Kimobetsu y Jozankei: curvas, rampas, puentes, galería antialudes y túnel, con hielo negro en puentes y bocas de túnel.",
+  "kind": "real",
+  "lengthKm": 13.3
+ }
+]
